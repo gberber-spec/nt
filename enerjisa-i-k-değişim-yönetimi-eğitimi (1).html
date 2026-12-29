@@ -1,0 +1,1156 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <title>Enerjisa İK - Değişim Yönetimi Eğitimi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #e2e8f0; }
+    .slide-container {
+      width: 1280px;
+      height: 720px;
+      margin: 0 auto;
+      overflow: hidden;
+      box-sizing: border-box;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+<style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>.lms-source-label {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #e0e0e0;
+    color: #333;
+    border-radius: 10px;
+    padding: 4px 4px;
+    font-family: sans-serif;
+    font-size: 10px;
+    pointer-events: none;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+</style><style>.slide-container.slide-attributions .attribution-safe-zone {
+  width: 100%;
+  height: 100%;
+  padding: 60px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  overflow: hidden;
+}
+.slide-container.slide-attributions .attribution-safe-zone .slide-title {
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .content-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item {
+  align-items: center;
+  border-bottom: 1px solid #757575;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 90px 1fr;
+  padding: 15px 0;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::before {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item::after {
+  display: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item:last-child {
+  border-bottom: none;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution-list__item .attribution__thumbnail {
+  height: 50px;
+  width: 90px;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__thumbnail .attribution__thumbnail__image {
+  border-radius: 8px;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: flex-start;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__raw-url {
+  color: inherit;
+  font-size: 13px;
+  margin: 0;
+  word-break: break-all;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title {
+  color: inherit;
+  font-size: 16px;
+  margin: 0;
+  text-align: left;
+}
+.slide-container.slide-attributions .attribution-safe-zone .attribution__details .attribution__title > .attribution__link {
+  color: #4f46e5;
+  text-decoration: none;
+}
+</style><style>/* The container that fills available space and centers the slide. */
+#slideshow-holder {
+    flex-grow: 1;
+    width: 100%;
+    padding: 0.25rem 1rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* UI controls should not be text-selectable. */
+#nav-controls.select-none,
+#theme-toggle.select-none {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* The slide canvas, scaled via CSS zoom to fit available space. */
+#slideshow-wrapper {
+    width: 1280px;
+    height: 720px;
+    position: relative;
+    flex-shrink: 0;
+    border-radius: 0.5rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    overflow: hidden;
+}
+
+/* Update slide container styles */
+.slide-container {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Make the active slide visible */
+.slide-container.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+</style><script src="https://cdn.tailwindcss.com/3.4.17"></script><script>tailwind.config = {
+  darkMode: 'class',
+  corePlugins: {
+    preflight: false,
+  },
+};
+</script></head>
+<body class="bg-white dark:bg-[#1f1f1f] flex flex-col h-screen transition-colors duration-300 gap-3">
+
+  <!-- SLIDE 1: TITLE (Dark) -->
+  
+
+  <!-- SLIDE 2: GÜNDEM -->
+  
+
+  <!-- SLIDE 3: BÖLÜM 1 DİVİDER -->
+  
+
+  <!-- SLIDE 3: BÖLÜM 1 DİVİDER -->
+  
+
+  <!-- SLIDE 4: DEĞİŞİM NEDEN ZOR? -->
+  
+
+  <!-- SLIDE 5: KİŞİSEL HİKAYE OPRAH WINFREY -->
+  
+
+  <!-- SLIDE 6: ALIŞKANLIK DÖNGÜSÜ -->
+  
+
+  <!-- SLIDE 7: BİREYSEL DİRENÇ TÜRLERİ -->
+  
+
+  <!-- SLIDE 7: BİREYSEL DİRENÇ TÜRLERİ -->
+  
+
+  <!-- SLIDE 8: EGZERSİZ DEĞİŞİM AYNASI -->
+  
+
+  <!-- SLIDE 9: BÖLÜM 2 DİVİDER -->
+  
+
+  <!-- SLIDE 10: BÜYÜK RAKAM -->
+  
+
+  <!-- SLIDE 11: 2026 TRENDLERİ 4 KART -->
+  
+
+  <!-- SLIDE 12: İK'NIN DEĞİŞEN ROLÜ -->
+  
+
+  <!-- SLIDE 13: PSİKOLOJİK GÜVENLİK -->
+  
+
+  <!-- SLIDE 14: BÖLÜM 3 DİVİDER -->
+  
+
+  <!-- SLIDE 16: MICROSOFT HİKAYESİ -->
+  
+
+  <!-- SLIDE 17: NETFLIX EVRİMİ -->
+  
+
+  <!-- SLIDE 18: KODAK VE NOKIA -->
+  
+
+  <!-- SLIDE 18: KODAK VE NOKIA -->
+  
+
+  <!-- SLIDE 19: ENERJİSA BAĞLAMI -->
+  
+
+  <!-- SLIDE 20: BÖLÜM 4 DİVİDER -->
+  
+
+  <!-- SLIDE 22: EVRE 1-2 -->
+  
+
+  <!-- SLIDE 23: EVRE 3-4 -->
+  
+
+  <!-- SLIDE 24: EVRE 5-6 -->
+  
+
+  <!-- SLIDE 23: EVRE 3-4 -->
+  
+
+  <!-- SLIDE 24: EVRE 5-6 -->
+  
+
+  <!-- SLIDE 25: EVRE 7 KEŞİF -->
+  
+
+  <!-- SLIDE 26: GESTALT İK TABLOSU -->
+  
+
+  <!-- SLIDE 27: BÖLÜM 5 DİVİDER -->
+  
+
+  <!-- SLIDE 28: ADKAR 5 ADIM -->
+  
+
+  <!-- SLIDE 29: ADKAR VAKA ÇALIŞMASI -->
+  
+
+  <!-- SLIDE 30: KAPANIŞ (Dark) -->
+  
+
+  <!-- SLIDE 29: ADKAR VAKA ÇALIŞMASI -->
+  
+
+  <!-- SLIDE 30: KAPANIŞ (Dark) -->
+  
+
+
+
+<div id="nav-controls" class="select-none flex-shrink-0 w-full flex items-center justify-between py-2 px-8">
+    <div class="inline-flex items-center h-9 bg-[#FAF9F9] dark:bg-gray-800 rounded-[48px] p-1 gap-3 overflow-hidden">
+        <button id="prev-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <span id="slide-counter" data-format="compact" class="font-normal text-black dark:text-gray-200 tabular-nums select-none" style="font-size:15px;line-height:20px;"></span>
+        <button id="next-slide" class="flex items-center justify-center h-8 w-8 text-black dark:text-gray-200 disabled:opacity-30 disabled:cursor-not-allowed border-none bg-transparent p-0 leading-[0] cursor-pointer transition-colors overflow-hidden">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </div>
+    <button id="theme-toggle" class="select-none bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm p-2 rounded-full shadow-md text-gray-700 dark:text-gray-300 hover:text-black dark:hover:text-white transition-all duration-300 z-20 border-none leading-[0] cursor-pointer">
+        <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+        <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 -960 960 960"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"></path></svg>
+    </button>
+</div>
+
+<div id="slideshow-holder"><div id="slideshow-wrapper"><div class="slide-container" id="slide1" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#0f172a;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1.2 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:16px;font-weight:700;color:#f59e0b;letter-spacing:2px;margin:0 0 20px 0;">ENERJİSA İNSAN KAYNAKLARI</p>
+      <h1 contenteditable="true" style="font-size:60px;font-weight:800;color:#f8fafc;margin:0;line-height:1.1;">Değişim Yönetimi:<br>Dönüşüm Yolculuğu</h1>
+      <p contenteditable="true" style="font-size:22px;color:#cbd5e1;margin:24px 0 0 0;line-height:1.4;">Kişisel farkındalıktan organizasyonel çevikliğe 2,5 saatlik interaktif eğitim programı</p>
+      <div style="width:72px;height:4px;background:#f59e0b;margin:36px 0 0 0;"></div>
+    </div>
+    <div style="flex:0.8 1 0;height:480px;border-radius:16px;overflow:hidden;">
+      <img src="https://www.climaticoanalysis.org/wp-content/uploads/2026/12/wind-energy-modern-wind-turbines-golden-hour.jpeg" alt="Yenilenebilir enerji ve dönüşüm" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div><div class="slide-container" id="slide2" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#f59e0b;margin:0 0 8px 0;">2,5 SAATLİK AKIŞ</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Eğitim Yol Haritamız</h2>
+    <div style="width:100%;height:180px;border-radius:16px;overflow:hidden;margin-bottom:24px;">
+      <img src="https://images.stockcake.com/public/f/4/e/f4ee8006-121c-4cff-9d8e-f810355a674b/colorful-creative-planning-stockcake.jpg" alt="Eğitim planlama ve yol haritası" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div style="flex-grow:1;display:flex;align-items:center;justify-content:center;gap:20px;width:100%;">
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 18px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:26px;font-weight:800;color:#f59e0b;margin:0 0 8px 0;">01</p>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Kişisel Değişim</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Alışkanlıklar ve direnç (30 dk)</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 18px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:26px;font-weight:800;color:#f59e0b;margin:0 0 8px 0;">02</p>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Trendler 2026</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Yapay zeka ve İK (25 dk)</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 18px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:26px;font-weight:800;color:#f59e0b;margin:0 0 8px 0;">03</p>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Organizasyonel</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Dönüşüm hikayeleri (30 dk)</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 18px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:26px;font-weight:800;color:#f59e0b;margin:0 0 8px 0;">04</p>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Gestalt Eğrisi</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Duygusal döngü (35 dk)</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 18px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:26px;font-weight:800;color:#f59e0b;margin:0 0 8px 0;">05</p>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">ADKAR Modeli</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Eylem planı (30 dk)</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide3" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:18px;font-weight:700;color:#f59e0b;margin:0 0 16px 0;">BÖLÜM 01</p>
+      <h2 contenteditable="true" style="font-size:56px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">Kişisel Değişim</h2>
+      <p contenteditable="true" style="font-size:24px;color:#475569;margin:0;">Her büyük kurumsal dönüşüm tek bir insanın zihin yapısındaki kırılmayla başlar.</p>
+      <div style="width:64px;height:4px;background:#0ea5e9;margin:32px 0 0 0;"></div>
+    </div>
+    <div style="flex:1 1 0;height:420px;border-radius:16px;overflow:hidden;">
+      <img src="https://images.stockcake.com/public/a/9/9/a99591a9-e92c-41fc-b7a3-a124c4f35ef3_large/sunset-business-silhouette-stockcake.jpg" alt="Kişisel farkındalık ve yeni başlangıç" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div><div class="slide-container" id="slide3" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;justify-content:center;">
+    <p contenteditable="true" style="font-size:18px;font-weight:700;color:#f59e0b;margin:0 0 16px 0;">BÖLÜM 01</p>
+    <h2 contenteditable="true" style="font-size:56px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">Kişisel Değişim</h2>
+    <p contenteditable="true" style="font-size:24px;color:#475569;margin:0;max-width:600px;">Her büyük kurumsal dönüşüm tek bir insanın zihin yapısındaki kırılmayla başlar.</p>
+    <div style="width:64px;height:4px;background:#0ea5e9;margin:32px 0 0 0;"></div>
+  </div><div class="slide-container" id="slide4" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Beynimiz Değişimi Neden Sever Mi?</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:24px;">
+        <p contenteditable="true" style="font-size:22px;font-weight:600;color:#0f172a;margin:0;">Konfor alanı enerji tasarrufu sağlar.</p>
+        <ul style="font-size:20px;color:#334155;line-height:1.8;padding-left:24px;margin:0;">
+          <li contenteditable="true"><b>Belirsizlik:</b> Beyin tarafından tehdit algılanır.</li>
+          <li contenteditable="true"><b>Kayıp Korkusu:</b> Kazanma arzusundan 2 kat güçlüdür.</li>
+          <li contenteditable="true"><b>Otomatik Pilot:</b> Günlük kararların %95&#39;i alışkanlıktır.</li>
+          <li contenteditable="true"><b>Bilişsel Yük:</b> Yeni davranış yüksek enerji tüketir.</li>
+        </ul>
+      </div>
+      <div style="flex:1 1 0;height:420px;border-radius:16px;overflow:hidden;">
+        <img src="https://images.stockcake.com/public/a/9/9/a99591a9-e92c-41fc-b7a3-a124c4f35ef3_large/sunset-business-silhouette-stockcake.jpg" alt="Gün doğumuna bakan iş kadını" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide5" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#0ea5e9;margin:0 0 8px 0;">İLHAM VEREN HİKAYE</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Kişisel Değişim: Oprah Winfrey</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://media.istockphoto.com/id/2223522049/photo/african-businessman-speaking-at-a-global-economic-strategies-at-international-business.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=EiQxQCPoa6oTipHxoqiB2G8XJHr0Zo3K2V09For86rc=" alt="Sahnede konuşan lider" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:20px;">
+        <p contenteditable="true" style="font-size:24px;font-weight:700;color:#f59e0b;margin:0;">&#34;Hatalar en iyi öğretmenlerdir.&#34;</p>
+        <p contenteditable="true" style="font-size:20px;color:#334155;margin:0;line-height:1.5;">1977&#39;de haber spikerliğinden kovuldu. Duygusal olması başarısızlık sayıldı. Ancak bu özelliği talk-show formatına dönüştürerek küresel bir medya imparatorluğu kurdu.</p>
+        <p contenteditable="true" style="font-size:18px;font-weight:600;color:#0f172a;margin:8px 0 0 0;">Ders: Zayıflık görülen yönler doğru bağlamda en büyük güce dönüşür.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide6" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Kişisel Değişim İçin Alışkanlık Döngüsü</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:36px;width:100%;">
+      <div style="flex:1.3 1 0;display:flex;align-items:center;justify-content:center;gap:16px;">
+        <div style="background:#f8fafc;border-radius:16px;padding:32px 20px;flex:1 1 0;text-align:center;">
+          <i class="fa-solid fa-bolt" style="font-size:36px;color:#f59e0b;margin-bottom:16px;"></i>
+          <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 8px 0;">1. Tetikleyici</h3>
+          <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Davranışı başlatan dışsal sinyal.</p>
+        </div>
+        <i class="fa-solid fa-arrow-right" style="font-size:22px;color:#cbd5e1;"></i>
+        <div style="background:#f8fafc;border-radius:16px;padding:32px 20px;flex:1 1 0;text-align:center;">
+          <i class="fa-solid fa-repeat" style="font-size:36px;color:#0ea5e9;margin-bottom:16px;"></i>
+          <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 8px 0;">2. Rutin</h3>
+          <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Tekrarlanan eylem adımı.</p>
+        </div>
+        <i class="fa-solid fa-arrow-right" style="font-size:22px;color:#cbd5e1;"></i>
+        <div style="background:#f8fafc;border-radius:16px;padding:32px 20px;flex:1 1 0;text-align:center;">
+          <i class="fa-solid fa-trophy" style="font-size:36px;color:#10b981;margin-bottom:16px;"></i>
+          <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 8px 0;">3. Ödül</h3>
+          <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Kalıcı kılan kazanım.</p>
+        </div>
+      </div>
+      <div style="flex:0.7 1 0;height:360px;border-radius:16px;overflow:hidden;">
+        <img src="https://media.istockphoto.com/id/1486907292/photo/man-climbing-up-mountain-cliff-working-hard-to-reach-goals.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=i5FnrK8Lfb90oUPUKynJgeCMaZeFehBuhLh1EaS3OSQ=" alt="Zirveye tırmanan ve alışkanlık kazanan kişi" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide7" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Değişime Karşı 3 Temel Direnç</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:40px;width:100%;">
+      <div style="flex:0.9 1 0;height:380px;border-radius:16px;overflow:hidden;">
+        <img src="https://media.istockphoto.com/id/2223522049/photo/african-businessman-speaking-at-a-global-economic-strategies-at-international-business.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=EiQxQCPoa6oTipHxoqiB2G8XJHr0Zo3K2V09For86rc=" alt="Direnç yönetimi ve liderlik iletişimi" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1.1 1 0;display:flex;flex-direction:column;gap:20px;">
+        <div style="background:#ffffff;border-radius:12px;padding:24px 28px;display:flex;align-items:center;gap:20px;">
+          <i class="fa-solid fa-brain" style="font-size:30px;color:#0ea5e9;"></i>
+          <div>
+            <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 4px 0;">Bilişsel Direnç</h3>
+            <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">&#34;Bunu anlamıyorum.&#34;</p>
+          </div>
+        </div>
+        <div style="background:#ffffff;border-radius:12px;padding:24px 28px;display:flex;align-items:center;gap:20px;">
+          <i class="fa-solid fa-heart-crack" style="font-size:30px;color:#f59e0b;"></i>
+          <div>
+            <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 4px 0;">Duygusal Direnç</h3>
+            <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">&#34;Bunu istemiyorum.&#34;</p>
+          </div>
+        </div>
+        <div style="background:#ffffff;border-radius:12px;padding:24px 28px;display:flex;align-items:center;gap:20px;">
+          <i class="fa-solid fa-shield-halved" style="font-size:30px;color:#ef4444;"></i>
+          <div>
+            <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 4px 0;">Davranışsal Direnç</h3>
+            <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">&#34;Sana güvenmiyorum.&#34;</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide7" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Değişime Karşı 3 Temel Direnç</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:28px;width:100%;">
+      <div style="background:#ffffff;border-radius:12px;padding:36px 28px;flex:1 1 0;">
+        <i class="fa-solid fa-brain" style="font-size:32px;color:#0ea5e9;margin-bottom:16px;"></i>
+        <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#0f172a;margin:0 0 10px 0;">Bilişsel Direnç</h3>
+        <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">&#34;Bunu anlamıyorum.&#34;</p>
+      </div>
+      <div style="background:#ffffff;border-radius:12px;padding:36px 28px;flex:1 1 0;">
+        <i class="fa-solid fa-heart-crack" style="font-size:32px;color:#f59e0b;margin-bottom:16px;"></i>
+        <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#0f172a;margin:0 0 10px 0;">Duygusal Direnç</h3>
+        <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">&#34;Bunu istemiyorum.&#34;</p>
+      </div>
+      <div style="background:#ffffff;border-radius:12px;padding:36px 28px;flex:1 1 0;">
+        <i class="fa-solid fa-shield-halved" style="font-size:32px;color:#ef4444;margin-bottom:16px;"></i>
+        <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#0f172a;margin:0 0 10px 0;">Davranışsal Direnç</h3>
+        <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">&#34;Sana güvenmiyorum.&#34;</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide8" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#f59e0b;margin:0 0 8px 0;">İNTERAKTİF UYGULAMA • 10 DAKİKA</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Kişisel Egzersiz: Değişim Aynası</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;">
+        <ul style="font-size:22px;color:#1e293b;line-height:2;padding-left:28px;margin:0;">
+          <li contenteditable="true"><b>Son Değişim:</b> Hayatınızdaki en zorlu geçiş neydi?</li>
+          <li contenteditable="true"><b>İlk Tepki:</b> Duygunuz korku mu, heyecan mıydı?</li>
+          <li contenteditable="true"><b>Kırılma Anı:</b> Kabullenmenizi sağlayan şey ne oldu?</li>
+          <li contenteditable="true"><b>Paylaşım:</b> Yanınızdaki arkadaşınızla 3 dakika konuşun.</li>
+        </ul>
+      </div>
+      <div style="flex:1 1 0;height:380px;border-radius:16px;overflow:hidden;">
+        <img src="https://images.stockcake.com/public/f/4/e/f4ee8006-121c-4cff-9d8e-f810355a674b/colorful-creative-planning-stockcake.jpg" alt="Minimalist çalışma alanı ve not kağıtları" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide9" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1 1 0;height:420px;border-radius:16px;overflow:hidden;">
+      <img src="https://img.magnific.com/premium-photo/modern-glass-building-with-reflective-facade-bright-daylight-clear-blue-sky-trees-surrounding-wet-pa_1308352-51078.jpg?semt=ais_hybrid&amp;w=740&amp;q=80" alt="Modern kurumsal dönüşüm" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:18px;font-weight:700;color:#f59e0b;margin:0 0 16px 0;">BÖLÜM 02</p>
+      <h2 contenteditable="true" style="font-size:52px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">Değişim Yönetimi Trendleri</h2>
+      <p contenteditable="true" style="font-size:22px;color:#475569;margin:0;">2026 yılında hız, yapay zeka ve insan odaklılık değişimin yeni kurallarını yazıyor.</p>
+      <div style="width:64px;height:4px;background:#0ea5e9;margin:32px 0 0 0;"></div>
+    </div>
+  </div><div class="slide-container" id="slide10" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:32px;font-weight:700;color:#0f172a;margin:0 0 24px 0;">Küresel Dönüşüm Gerçeği</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:48px;">
+      <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+        <p contenteditable="true" style="font-size:128px;font-weight:800;color:#f59e0b;margin:0;line-height:1;">%26</p>
+        <p contenteditable="true" style="font-size:22px;color:#334155;margin:20px 0 0 0;max-width:480px;">Kurumsal dönüşüm projelerinin yalnızca dörtte biri kalıcı değer yaratabiliyor.</p>
+      </div>
+      <div style="flex:1 1 0;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://as1.ftcdn.net/v2/jpg/21/52/28/66/1000_F_2152286623_zv6w0zMeLCfIgSUqjvsmv6xpwL0x9UnK.jpg" alt="Kurumsal ekip ve dönüşüm başarısı" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide11" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">2026 Değişim Yönetimi Trendleri</h2>
+    <div style="width:100%;height:190px;border-radius:16px;overflow:hidden;margin-bottom:24px;">
+      <img src="https://www.climaticoanalysis.org/wp-content/uploads/2026/12/wind-energy-modern-wind-turbines-golden-hour.jpeg" alt="Geleceğin sürdürülebilir iş dünyası" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:24px;width:100%;">
+      <div style="background:#ffffff;border-radius:12px;padding:28px 22px;flex:1 1 0;">
+        <i class="fa-solid fa-robot" style="font-size:26px;color:#0ea5e9;margin-bottom:12px;"></i>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">AI Entegrasyonu</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Duygu analizi ve kişiselleştirilmiş iletişim.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:12px;padding:28px 22px;flex:1 1 0;">
+        <i class="fa-solid fa-battery-quarter" style="font-size:26px;color:#f59e0b;margin-bottom:12px;"></i>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Değişim Yorgunluğu</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Sürekli dönüşümde tempo planlaması.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:12px;padding:28px 22px;flex:1 1 0;">
+        <i class="fa-solid fa-chart-line" style="font-size:26px;color:#10b981;margin-bottom:12px;"></i>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Veri Odaklı İK</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Gerçek zamanlı adaptasyon metrikleri.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:12px;padding:28px 22px;flex:1 1 0;">
+        <i class="fa-solid fa-layer-group" style="font-size:26px;color:#6366f1;margin-bottom:12px;"></i>
+        <h3 contenteditable="true" style="font-size:19px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Kalıcı Yetkinlik</h3>
+        <p contenteditable="true" style="font-size:17px;color:#475569;margin:0;">Proje değil günlük kurum kültürü.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide12" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">İK&#39;nın Değişen Rolü</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:28px;width:100%;">
+      <div style="flex:1 1 0;background:#f8fafc;border-radius:16px;padding:32px;">
+        <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#64748b;margin:0 0 18px 0;">Geleneksel İK</h3>
+        <ul style="font-size:18px;color:#475569;line-height:1.9;padding-left:20px;margin:0;">
+          <li contenteditable="true">Duyuru ve tek yönlü iletişim</li>
+          <li contenteditable="true">Sınıf içi eğitimler</li>
+          <li contenteditable="true">Süreç ve uyum takibi</li>
+          <li contenteditable="true">Değişim sonrası anketler</li>
+        </ul>
+      </div>
+      <div style="flex:0.8 1 0;height:360px;border-radius:16px;overflow:hidden;">
+        <img src="https://images.stockcake.com/public/f/4/e/f4ee8006-121c-4cff-9d8e-f810355a674b/colorful-creative-planning-stockcake.jpg" alt="Modern İK planlama ve iş birliği" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1 1 0;background:#fffbeb;border-radius:16px;padding:32px;">
+        <h3 contenteditable="true" style="font-size:22px;font-weight:700;color:#d97706;margin:0 0 18px 0;">Yeni Nesil Enerjisa İK</h3>
+        <ul style="font-size:18px;color:#0f172a;line-height:1.9;padding-left:20px;margin:0;">
+          <li contenteditable="true">Çift yönlü diyalog</li>
+          <li contenteditable="true">İş akışında mikro öğrenme</li>
+          <li contenteditable="true">Psikolojik güvenlik</li>
+          <li contenteditable="true">Proaktif lider koçluğu</li>
+        </ul>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide13" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Psikolojik Güvenlik ve Dayanıklılık</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://as1.ftcdn.net/v2/jpg/21/52/28/66/1000_F_2152286623_zv6w0zMeLCfIgSUqjvsmv6xpwL0x9UnK.jpg" alt="Birlikte çalışan mutlu kurumsal ekip" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:20px;">
+        <p contenteditable="true" style="font-size:24px;font-weight:700;color:#0ea5e9;margin:0;">&#34;Hata yapmaktan korkmayan ekipler hızlı öğrenir.&#34;</p>
+        <p contenteditable="true" style="font-size:20px;color:#334155;margin:0;line-height:1.5;">Sürekli değişim çağında çalışanların en büyük ihtiyacı yargılanmadan soru sorabilmektir.</p>
+        <p contenteditable="true" style="font-size:18px;font-weight:600;color:#0f172a;margin:8px 0 0 0;">İK&#39;nın gücü güven ortamını korumaktan geçer.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide14" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:18px;font-weight:700;color:#f59e0b;margin:0 0 16px 0;">BÖLÜM 03</p>
+      <h2 contenteditable="true" style="font-size:52px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">Organizasyonel Değişim</h2>
+      <p contenteditable="true" style="font-size:22px;color:#475569;margin:0;">Dünya devlerinin başarı ve başarısızlık hikayelerinden öğrenilen kritik dersler.</p>
+      <div style="width:64px;height:4px;background:#0ea5e9;margin:32px 0 0 0;"></div>
+    </div>
+    <div style="flex:1 1 0;height:420px;border-radius:16px;overflow:hidden;">
+      <img src="https://img.magnific.com/premium-photo/modern-glass-building-with-reflective-facade-bright-daylight-clear-blue-sky-trees-surrounding-wet-pa_1308352-51078.jpg?semt=ais_hybrid&amp;w=740&amp;q=80" alt="Kurumsal dönüşüm mimarisi" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div><div class="slide-container" id="slide16" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#0ea5e9;margin:0 0 8px 0;">BAŞARI HİKAYESİ</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Microsoft ve Satya Nadella Dönüşümü</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:20px;">
+        <p contenteditable="true" style="font-size:24px;font-weight:700;color:#0f172a;margin:0;">&#34;Her Şeyi Bilen&#34; kültüründen &#34;Her Şeyi Öğrenen&#34; kültürüne.</p>
+        <p contenteditable="true" style="font-size:20px;color:#334155;margin:0;line-height:1.5;">2014&#39;te Satya Nadella göreve geldiğinde şirket içi rekabet yüksekti. Empati, gelişim zihniyeti ve bulut odağıyla piyasa değerini 10 kattan fazla artırdı.</p>
+        <p contenteditable="true" style="font-size:18px;font-weight:600;color:#f59e0b;margin:8px 0 0 0;">Ders: Kültür stratejiyi kahvaltıda yer.</p>
+      </div>
+      <div style="flex:1 1 0;height:380px;background:#ffffff;border-radius:16px;padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+        <p contenteditable="true" style="font-size:80px;font-weight:800;color:#0ea5e9;margin:0;line-height:1;">10x</p>
+        <p contenteditable="true" style="font-size:20px;color:#475569;margin:16px 0 0 0;">Kültürel dönüşüm sonrası piyasa değeri artışı</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide17" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#f59e0b;margin:0 0 8px 0;">BAŞARI HİKAYESİ</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">Netflix: Kendini Yeniden İcat Etmek</h2>
+    <div style="width:100%;height:190px;border-radius:16px;overflow:hidden;margin-bottom:24px;">
+      <img src="https://media.istockphoto.com/id/1486907292/photo/man-climbing-up-mountain-cliff-working-hard-to-reach-goals.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=i5FnrK8Lfb90oUPUKynJgeCMaZeFehBuhLh1EaS3OSQ=" alt="Sürekli evrim ve zirveye tırmanış" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div style="flex-grow:1;display:flex;align-items:center;justify-content:center;gap:28px;width:100%;">
+      <div style="background:#f8fafc;border-radius:12px;padding:30px 24px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:22px;font-weight:800;color:#f59e0b;margin:0 0 10px 0;">1997</p>
+        <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Postayla DVD</h3>
+        <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">Fiziksel kiralama modelinde devrim.</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:30px 24px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:22px;font-weight:800;color:#0ea5e9;margin:0 0 10px 0;">2007</p>
+        <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Dijital Yayın</h3>
+        <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">Kendi işini dönüştürme cesareti.</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:30px 24px;flex:1 1 0;">
+        <p contenteditable="true" style="font-size:22px;font-weight:800;color:#10b981;margin:0 0 10px 0;">2013+</p>
+        <h3 contenteditable="true" style="font-size:21px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Orijinal İçerik</h3>
+        <p contenteditable="true" style="font-size:18px;color:#475569;margin:0;">Küresel medya ve stüdyo devi.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide18" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#ef4444;margin:0 0 8px 0;">DÖNÜŞÜM DERSLERİ</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Değişime Direnmenin Bedeli</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:28px;width:100%;">
+      <div style="flex:1 1 0;background:#ffffff;border-radius:16px;padding:36px;">
+        <h3 contenteditable="true" style="font-size:26px;font-weight:800;color:#0f172a;margin:0 0 14px 0;">Kodak</h3>
+        <p contenteditable="true" style="font-size:19px;color:#334155;margin:0 0 14px 0;">Dijital kamerayı 1975&#39;te ilk kendisi icat etti.</p>
+        <p contenteditable="true" style="font-size:17px;font-weight:600;color:#ef4444;margin:0;">Film satışlarını koruma refleksi 2012&#39;de iflas getirdi.</p>
+      </div>
+      <div style="flex:0.8 1 0;height:360px;border-radius:16px;overflow:hidden;">
+        <img src="https://images.stockcake.com/public/a/9/9/a99591a9-e92c-41fc-b7a3-a124c4f35ef3_large/sunset-business-silhouette-stockcake.jpg" alt="Ufka bakan liderlik perspektifi" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:16px;padding:36px;">
+        <h3 contenteditable="true" style="font-size:26px;font-weight:800;color:#0f172a;margin:0 0 14px 0;">Nokia</h3>
+        <p contenteditable="true" style="font-size:19px;color:#334155;margin:0 0 14px 0;">Küresel telefon pazarının %40&#39;ından fazlasına hakimdi.</p>
+        <p contenteditable="true" style="font-size:17px;font-weight:600;color:#ef4444;margin:0;">Yazılım ekosistemini geç görmesi liderliğini bitirdi.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide18" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#ef4444;margin:0 0 8px 0;">DÖNÜŞÜM DERSLERİ</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Değişime Direnmenin Bedeli</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:48px;width:100%;">
+      <div style="flex:1 1 0;background:#ffffff;border-radius:16px;padding:40px;">
+        <h3 contenteditable="true" style="font-size:28px;font-weight:800;color:#0f172a;margin:0 0 16px 0;">Kodak</h3>
+        <p contenteditable="true" style="font-size:20px;color:#334155;margin:0 0 16px 0;">Dijital kamerayı 1975&#39;te ilk kendisi icat etti.</p>
+        <p contenteditable="true" style="font-size:18px;font-weight:600;color:#ef4444;margin:0;">Film satışlarını koruma refleksi şirketi 2012&#39;de iflasa götürdü.</p>
+      </div>
+      <div style="flex:1 1 0;background:#ffffff;border-radius:16px;padding:40px;">
+        <h3 contenteditable="true" style="font-size:28px;font-weight:800;color:#0f172a;margin:0 0 16px 0;">Nokia</h3>
+        <p contenteditable="true" style="font-size:20px;color:#334155;margin:0 0 16px 0;">Bir dönem küresel telefon pazarının %40&#39;ından fazlasına hakimdi.</p>
+        <p contenteditable="true" style="font-size:18px;font-weight:600;color:#ef4444;margin:0;">Yazılım ekosistemindeki değişimi geç kabullenmesi liderliğini bitirdi.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide19" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#f59e0b;margin:0 0 8px 0;">BİZİM HİKAYEMİZ</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Enerjisa: Yeni Enerji Dünyası</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:20px;">
+        <p contenteditable="true" style="font-size:22px;font-weight:700;color:#0f172a;margin:0;">Daha İyi Bir Gelecek İçin Dönüşüm</p>
+        <ul style="font-size:20px;color:#334155;line-height:1.8;padding-left:24px;margin:0;">
+          <li contenteditable="true"><b>Değerlerimiz:</b> Cesaret, Sürekli Gelişim, Katılım</li>
+          <li contenteditable="true"><b>Sürdürülebilirlik:</b> Düşük karbonlu enerji geleceği</li>
+          <li contenteditable="true"><b>Kapsayıcılık:</b> &#34;Sensiz Olmaz&#34; platformu</li>
+        </ul>
+      </div>
+      <div style="flex:1 1 0;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://www.climaticoanalysis.org/wp-content/uploads/2026/12/wind-energy-modern-wind-turbines-golden-hour.jpeg" alt="Yenilenebilir enerji rüzgar türbinleri" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide20" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1 1 0;height:420px;border-radius:16px;overflow:hidden;">
+      <img src="https://as1.ftcdn.net/v2/jpg/21/52/28/66/1000_F_2152286623_zv6w0zMeLCfIgSUqjvsmv6xpwL0x9UnK.jpg" alt="İnsan odaklı duygusal yolculuk" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:18px;font-weight:700;color:#f59e0b;margin:0 0 16px 0;">BÖLÜM 04</p>
+      <h2 contenteditable="true" style="font-size:52px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">Gestalt Değişim Eğrisi</h2>
+      <p contenteditable="true" style="font-size:22px;color:#475569;margin:0;">Değişim doğrusal bir çizgi değildir; insan duygularının iniş çıkışlı doğal bir yolculuğudur.</p>
+      <div style="width:64px;height:4px;background:#0ea5e9;margin:32px 0 0 0;"></div>
+    </div>
+  </div><div class="slide-container" id="slide22" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Evre 1 ve 2: İlk Karşılaşma</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:36px;width:100%;">
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:24px;">
+        <div style="background:#ffffff;border-radius:16px;padding:36px;">
+          <h3 contenteditable="true" style="font-size:24px;font-weight:800;color:#0f172a;margin:0 0 10px 0;">1. Şok</h3>
+          <p contenteditable="true" style="font-size:19px;color:#475569;margin:0;">&#34;Böyle bir değişimi hiç beklemiyordum.&#34;</p>
+        </div>
+        <div style="background:#ffffff;border-radius:16px;padding:36px;">
+          <h3 contenteditable="true" style="font-size:24px;font-weight:800;color:#0f172a;margin:0 0 10px 0;">2. İnkar</h3>
+          <p contenteditable="true" style="font-size:19px;color:#475569;margin:0;">&#34;Bu proje uzun sürmez, eskisine döneriz.&#34;</p>
+        </div>
+      </div>
+      <div style="flex:1 1 0;height:380px;border-radius:16px;overflow:hidden;">
+        <img src="https://media.istockphoto.com/id/2223522049/photo/african-businessman-speaking-at-a-global-economic-strategies-at-international-business.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=EiQxQCPoa6oTipHxoqiB2G8XJHr0Zo3K2V09For86rc=" alt="Değişim iletişimi ve ilk duyuru" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide23" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Evre 3 ve 4: Direnç Bölgesi</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:36px;width:100%;">
+      <div style="flex:1 1 0;height:380px;border-radius:16px;overflow:hidden;">
+        <img src="https://images.stockcake.com/public/f/4/e/f4ee8006-121c-4cff-9d8e-f810355a674b/colorful-creative-planning-stockcake.jpg" alt="Pazarlık ve ortak çözüm arayışı" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:24px;">
+        <div style="background:#fef2f2;border-radius:16px;padding:36px;">
+          <h3 contenteditable="true" style="font-size:24px;font-weight:800;color:#b91c1c;margin:0 0 10px 0;">3. Öfke / Hayal Kırıklığı</h3>
+          <p contenteditable="true" style="font-size:19px;color:#7f1d1d;margin:0;">&#34;Neden çalışan bir sistemi bozuyoruz?&#34;</p>
+        </div>
+        <div style="background:#fef2f2;border-radius:16px;padding:36px;">
+          <h3 contenteditable="true" style="font-size:24px;font-weight:800;color:#b91c1c;margin:0 0 10px 0;">4. Pazarlık</h3>
+          <p contenteditable="true" style="font-size:19px;color:#7f1d1d;margin:0;">&#34;Benim ekibim bu kuraldan muaf olsun.&#34;</p>
+        </div>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide24" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">Evre 5 ve 6: Dönüşüm Eşiği</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:36px;width:100%;">
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:24px;">
+        <div style="background:#f0f9ff;border-radius:16px;padding:36px;">
+          <h3 contenteditable="true" style="font-size:24px;font-weight:800;color:#0369a1;margin:0 0 10px 0;">5. Depresyon / Dip Nokta</h3>
+          <p contenteditable="true" style="font-size:19px;color:#0c4a6e;margin:0;">&#34;Yeni düzende nasıl başarılı olacağım?&#34;</p>
+        </div>
+        <div style="background:#ecfdf5;border-radius:16px;padding:36px;">
+          <h3 contenteditable="true" style="font-size:24px;font-weight:800;color:#047857;margin:0 0 10px 0;">6. Kabullenme</h3>
+          <p contenteditable="true" style="font-size:19px;color:#064e3b;margin:0;">&#34;Değişim gerçek, uyum sağlamalıyım.&#34;</p>
+        </div>
+      </div>
+      <div style="flex:1 1 0;height:380px;border-radius:16px;overflow:hidden;">
+        <img src="https://images.stockcake.com/public/a/9/9/a99591a9-e92c-41fc-b7a3-a124c4f35ef3_large/sunset-business-silhouette-stockcake.jpg" alt="Yeni başlangıçlara doğru kabullenme" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide23" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Evre 3 ve 4: Direnç Bölgesi</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:40px;width:100%;">
+      <div style="background:#fef2f2;border-radius:16px;padding:44px;flex:1 1 0;">
+        <h3 contenteditable="true" style="font-size:26px;font-weight:800;color:#b91c1c;margin:0 0 12px 0;">3. Öfke / Hayal Kırıklığı</h3>
+        <p contenteditable="true" style="font-size:20px;color:#7f1d1d;margin:0;">&#34;Neden çalışan bir sistemi bozuyoruz?&#34;</p>
+      </div>
+      <div style="background:#fef2f2;border-radius:16px;padding:44px;flex:1 1 0;">
+        <h3 contenteditable="true" style="font-size:26px;font-weight:800;color:#b91c1c;margin:0 0 12px 0;">4. Pazarlık</h3>
+        <p contenteditable="true" style="font-size:20px;color:#7f1d1d;margin:0;">&#34;Benim ekibim bu kuraldan muaf olsun.&#34;</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide24" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Evre 5 ve 6: Dönüşüm Eşiği</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:40px;width:100%;">
+      <div style="background:#f0f9ff;border-radius:16px;padding:44px;flex:1 1 0;">
+        <h3 contenteditable="true" style="font-size:26px;font-weight:800;color:#0369a1;margin:0 0 12px 0;">5. Depresyon / Dip Nokta</h3>
+        <p contenteditable="true" style="font-size:20px;color:#0c4a6e;margin:0;">&#34;Yeni düzende nasıl başarılı olacağım?&#34;</p>
+      </div>
+      <div style="background:#ecfdf5;border-radius:16px;padding:44px;flex:1 1 0;">
+        <h3 contenteditable="true" style="font-size:26px;font-weight:800;color:#047857;margin:0 0 12px 0;">6. Kabullenme</h3>
+        <p contenteditable="true" style="font-size:20px;color:#064e3b;margin:0;">&#34;Değişim gerçek, uyum sağlamalıyım.&#34;</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide25" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">Evre 7: Keşif ve Yeni Normal</h2>
+    <div style="flex-grow:1;display:flex;gap:48px;align-items:center;">
+      <div style="flex:1 1 0;height:400px;border-radius:16px;overflow:hidden;">
+        <img src="https://media.istockphoto.com/id/1486907292/photo/man-climbing-up-mountain-cliff-working-hard-to-reach-goals.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=i5FnrK8Lfb90oUPUKynJgeCMaZeFehBuhLh1EaS3OSQ=" alt="Dağ zirvesine ulaşan kişi" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <div style="flex:1 1 0;display:flex;flex-direction:column;gap:20px;">
+        <p contenteditable="true" style="font-size:26px;font-weight:800;color:#10b981;margin:0;">&#34;Bu yeni yöntem işimi gerçekten kolaylaştırıyor.&#34;</p>
+        <p contenteditable="true" style="font-size:20px;color:#334155;margin:0;line-height:1.5;">Çalışanlar yeni beceriler edinir, başarı hikayeleri paylaşılır ve kurumsal enerji yükselir.</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide26" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 28px 0;">İK İçin Gestalt Müdahale Rehberi</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;">
+      <table style="width:100%;border-collapse:collapse;background:#ffffff;border-radius:12px;overflow:hidden;">
+        <thead>
+          <tr style="background:#0f172a;color:#ffffff;">
+            <th contenteditable="true" style="padding:18px 24px;text-align:left;font-size:18px;">Evre</th>
+            <th contenteditable="true" style="padding:18px 24px;text-align:left;font-size:18px;">Çalışan İhtiyacı</th>
+            <th contenteditable="true" style="padding:18px 24px;text-align:left;font-size:18px;">İK Aksiyonu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td contenteditable="true" style="padding:18px 24px;font-weight:700;font-size:18px;color:#0f172a;">Şok ve İnkar</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Açık bilgi ve şeffaflık</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Sık iletişim ve vizyon paylaşımı</td>
+          </tr>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td contenteditable="true" style="padding:18px 24px;font-weight:700;font-size:18px;color:#ef4444;">Öfke ve Pazarlık</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Dinlenilmek ve empati</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Aktif dinleme ve geri bildirim</td>
+          </tr>
+          <tr style="border-bottom:1px solid #e2e8f0;">
+            <td contenteditable="true" style="padding:18px 24px;font-weight:700;font-size:18px;color:#0ea5e9;">Dip Nokta</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Güven ve koçluk desteği</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Birebir mentorluk ve eğitim</td>
+          </tr>
+          <tr>
+            <td contenteditable="true" style="padding:18px 24px;font-weight:700;font-size:18px;color:#10b981;">Kabullenme ve Keşif</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Takdir ve görünürlük</td>
+            <td contenteditable="true" style="padding:18px 24px;font-size:18px;color:#334155;">Küçük kazanımları kutlama</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div><div class="slide-container" id="slide27" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:18px;font-weight:700;color:#f59e0b;margin:0 0 16px 0;">BÖLÜM 05</p>
+      <h2 contenteditable="true" style="font-size:56px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">ADKAR Modeli</h2>
+      <p contenteditable="true" style="font-size:24px;color:#475569;margin:0;">Prosci tarafından geliştirilen ve bireysel dönüşümü sonuç odaklı yöneten 5 adımlı çerçeve.</p>
+      <div style="width:64px;height:4px;background:#0ea5e9;margin:32px 0 0 0;"></div>
+    </div>
+    <div style="flex:1 1 0;height:420px;border-radius:16px;overflow:hidden;">
+      <img src="https://media.istockphoto.com/id/1486907292/photo/man-climbing-up-mountain-cliff-working-hard-to-reach-goals.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=i5FnrK8Lfb90oUPUKynJgeCMaZeFehBuhLh1EaS3OSQ=" alt="ADKAR modeli ile adım adım başarı" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div><div class="slide-container" id="slide28" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#ffffff;display:flex;flex-direction:column;">
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 20px 0;">ADKAR: 5 Adımda Kalıcı Değişim</h2>
+    <div style="width:100%;height:190px;border-radius:16px;overflow:hidden;margin-bottom:24px;">
+      <img src="https://www.climaticoanalysis.org/wp-content/uploads/2026/12/wind-energy-modern-wind-turbines-golden-hour.jpeg" alt="Sürdürülebilir değişim ve ADKAR" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:16px;width:100%;">
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 16px;flex:1 1 0;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#f59e0b;margin:0 0 6px 0;">A</p>
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Farkındalık</h3>
+        <p contenteditable="true" style="font-size:16px;color:#475569;margin:0;">Neden değişiyoruz?</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 16px;flex:1 1 0;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#0ea5e9;margin:0 0 6px 0;">D</p>
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Arzu</h3>
+        <p contenteditable="true" style="font-size:16px;color:#475569;margin:0;">Benim için ne var?</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 16px;flex:1 1 0;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#6366f1;margin:0 0 6px 0;">K</p>
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Bilgi</h3>
+        <p contenteditable="true" style="font-size:16px;color:#475569;margin:0;">Nasıl yapılır?</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 16px;flex:1 1 0;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#10b981;margin:0 0 6px 0;">A</p>
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Yetenek</h3>
+        <p contenteditable="true" style="font-size:16px;color:#475569;margin:0;">Uygulayabiliyor muyum?</p>
+      </div>
+      <div style="background:#f8fafc;border-radius:12px;padding:24px 16px;flex:1 1 0;text-align:center;">
+        <p contenteditable="true" style="font-size:40px;font-weight:800;color:#f59e0b;margin:0 0 6px 0;">R</p>
+        <h3 contenteditable="true" style="font-size:18px;font-weight:700;color:#0f172a;margin:0 0 6px 0;">Pekiştirme</h3>
+        <p contenteditable="true" style="font-size:16px;color:#475569;margin:0;">Kalıcı oldu mu?</p>
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide29" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#f59e0b;margin:0 0 8px 0;">VAKA ÇALIŞMASI</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 24px 0;">ADKAR Uygulaması: Yeni İK Platformu</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;gap:48px;">
+      <div style="flex:1.2 1 0;">
+        <ul style="font-size:20px;color:#1e293b;line-height:2;padding-left:24px;margin:0;">
+          <li contenteditable="true"><b>Farkındalık:</b> Mevcut zaman kaybını verilerle paylaş.</li>
+          <li contenteditable="true"><b>Arzu:</b> Mobil erişim kolaylığını vurgula.</li>
+          <li contenteditable="true"><b>Bilgi:</b> Kısa video rehberler ve canlı demo düzenle.</li>
+          <li contenteditable="true"><b>Yetenek:</b> Pilot ekiplerle pratik yaptır.</li>
+          <li contenteditable="true"><b>Pekiştirme:</b> İlk kullanan elçileri ödüllendir.</li>
+        </ul>
+      </div>
+      <div style="flex:0.8 1 0;height:380px;border-radius:16px;overflow:hidden;">
+        <img src="https://as1.ftcdn.net/v2/jpg/21/52/28/66/1000_F_2152286623_zv6w0zMeLCfIgSUqjvsmv6xpwL0x9UnK.jpg" alt="Yeni İK platformu kullanan ekip" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+  </div><div class="slide-container" id="slide30" style="width:1280px;height:720px;margin:0 auto;padding:64px 80px;box-sizing:border-box;overflow:hidden;background:#0f172a;display:flex;align-items:center;gap:48px;">
+    <div style="flex:1 1 0;display:flex;flex-direction:column;justify-content:center;">
+      <p contenteditable="true" style="font-size:16px;font-weight:700;color:#f59e0b;letter-spacing:2px;margin:0 0 20px 0;">TEŞEKKÜRLER</p>
+      <h2 contenteditable="true" style="font-size:52px;font-weight:800;color:#f8fafc;margin:0 0 24px 0;">Değişimin Öncüsü Sensin</h2>
+      <p contenteditable="true" style="font-size:22px;color:#cbd5e1;margin:0;max-width:540px;">Sorularınız, paylaşımlarınız ve Enerjisa&#39;daki dönüşüm hikayeleriniz için hazırız.</p>
+      <div style="width:72px;height:4px;background:#f59e0b;margin:36px 0 0 0;"></div>
+    </div>
+    <div style="flex:0.9 1 0;height:420px;border-radius:16px;overflow:hidden;">
+      <img src="https://www.climaticoanalysis.org/wp-content/uploads/2026/12/wind-energy-modern-wind-turbines-golden-hour.jpeg" alt="Enerjisa geleceğe dönüşüm" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </div><div class="slide-container" id="slide29" style="width:1280px;height:720px;margin:0 auto;padding:48px 64px;box-sizing:border-box;overflow:hidden;background:#f8fafc;display:flex;flex-direction:column;">
+    <p contenteditable="true" style="font-size:14px;font-weight:700;color:#f59e0b;margin:0 0 8px 0;">VAKA ÇALIŞMASI</p>
+    <h2 contenteditable="true" style="font-size:36px;font-weight:800;color:#0f172a;margin:0 0 32px 0;">ADKAR Uygulaması: Yeni İK Platformu</h2>
+    <div style="flex-grow:1;display:flex;align-items:center;">
+      <ul style="font-size:22px;color:#1e293b;line-height:2.1;padding-left:28px;margin:0;">
+        <li contenteditable="true"><b>Farkındalık:</b> Mevcut sistemin zaman kaybını verilerle paylaş.</li>
+        <li contenteditable="true"><b>Arzu:</b> Mobil erişim kolaylığını liderler aracılığıyla vurgula.</li>
+        <li contenteditable="true"><b>Bilgi:</b> Kısa video rehberler ve canlı demo düzenle.</li>
+        <li contenteditable="true"><b>Yetenek:</b> Pilot ekiplerle pratik yaptır ve destek ver.</li>
+        <li contenteditable="true"><b>Pekiştirme:</b> İlk kullanan elçileri ödüllendir ve görünür kıl.</li>
+      </ul>
+    </div>
+  </div><div class="slide-container" id="slide30" style="width:1280px;height:720px;margin:0 auto;padding:64px;box-sizing:border-box;overflow:hidden;background:#0f172a;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+    <p contenteditable="true" style="font-size:16px;font-weight:700;color:#f59e0b;letter-spacing:2px;margin:0 0 20px 0;">TEŞEKKÜRLER</p>
+    <h2 contenteditable="true" style="font-size:56px;font-weight:800;color:#f8fafc;margin:0 0 24px 0;">Değişimin Öncüsü Sensin</h2>
+    <p contenteditable="true" style="font-size:22px;color:#cbd5e1;margin:0;max-width:640px;">Sorularınız, paylaşımlarınız ve Enerjisa&#39;daki dönüşüm hikayeleriniz için hazırız.</p>
+    <div style="width:72px;height:4px;background:#f59e0b;margin:36px 0 0 0;"></div>
+  </div><div class="slide-container slide-attributions" id="slide-attributions-1"><div class="attribution-safe-zone"><h2 class="slide-title">Image Sources</h2><div class="content-area"><ul class="attribution-list"><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2wWJbMoGV-42JWAabvL3Ked5yooMWYzYIfjUF5EemyXTRVM7nScJkLPdDOm_f" alt="Thumbnail for www.climaticoanalysis.org"></div><div class="attribution__details"><p class="attribution__raw-url">https://www.climaticoanalysis.org/wp-content/uploads/2026/12/wind-energy-modern-wind-turbines-golden-hour.jpeg</p><p class="attribution__title">Source: <a href="https://www.climaticoanalysis.org/what-is-wind-energy-advantages-and-disadvantages-explained/" target="_blank" class="attribution__link">www.climaticoanalysis.org</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScuZljLFA1XBGoAgyq0-UB2TWvUu-J2w0Ya1tBwVXuam9koxeaIDZW1uLPgNNL" alt="Thumbnail for stockcake.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://images.stockcake.com/public/f/4/e/f4ee8006-121c-4cff-9d8e-f810355a674b/colorful-creative-planning-stockcake.jpg</p><p class="attribution__title">Source: <a href="https://stockcake.com/i/colorful-creative-planning_1502756_1167395" target="_blank" class="attribution__link">stockcake.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuwcYJiJE3dHmAT_OXkwGH6nswoBM7juqpYVe60bcsBnHz3euwWrNYLEnZ2bAs" alt="Thumbnail for stockcake.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://images.stockcake.com/public/a/9/9/a99591a9-e92c-41fc-b7a3-a124c4f35ef3_large/sunset-business-silhouette-stockcake.jpg</p><p class="attribution__title">Source: <a href="https://stockcake.com/i/sunset-business-silhouette_1426149_288552" target="_blank" class="attribution__link">stockcake.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-YP1edGCbiPYVq2l4b5tCNrZb1sbbLFPy2XLriUjEX1Kd_elHHshipaLiiqRJ" alt="Thumbnail for www.istockphoto.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://media.istockphoto.com/id/2223522049/photo/african-businessman-speaking-at-a-global-economic-strategies-at-international-business.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=EiQxQCPoa6oTipHxoqiB2G8XJHr0Zo3K2V09For86rc=</p><p class="attribution__title">Source: <a href="https://www.istockphoto.com/photos/keynote-presentation-stage" target="_blank" class="attribution__link">www.istockphoto.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWl9l6Xq-bY8j8CqXZM9LfLZhas9qijyE1EmtAQERPNkFBF5yFHwEiWlW9sYoA" alt="Thumbnail for www.istockphoto.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://media.istockphoto.com/id/1486907292/photo/man-climbing-up-mountain-cliff-working-hard-to-reach-goals.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=i5FnrK8Lfb90oUPUKynJgeCMaZeFehBuhLh1EaS3OSQ=</p><p class="attribution__title">Source: <a href="https://www.istockphoto.com/photos/success-man-reaching-the-mountain-peak" target="_blank" class="attribution__link">www.istockphoto.com</a></p></div></li><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAqVSfbb-tLb8UehmvO96Rqa7MY8lP1Va7ES6rS2gWxe02AyoS8MGgcynbSl3F" alt="Thumbnail for www.magnific.com"></div><div class="attribution__details"><p class="attribution__raw-url">https://img.magnific.com/premium-photo/modern-glass-building-with-reflective-facade-bright-daylight-clear-blue-sky-trees-surrounding-wet-pa_1308352-51078.jpg?semt=ais_hybrid&amp;w=740&amp;q=80</p><p class="attribution__title">Source: <a href="https://www.magnific.com/free-photos-vectors/modern-glass-building" target="_blank" class="attribution__link">www.magnific.com</a></p></div></li></ul></div></div></div><div class="slide-container slide-attributions" id="slide-attributions-2"><div class="attribution-safe-zone"><h2 class="slide-title">Image Sources</h2><div class="content-area"><ul class="attribution-list"><li class="attribution-list__item"><div class="attribution__thumbnail"><img class="attribution__thumbnail__image" src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA2qg-4Amj58kn-tnsmyL_mEd7NcfPLYoASAGpr5ZMbc7Pz4yN5LXMdIrZqZ1B" alt="Thumbnail for www.europosters.se"></div><div class="attribution__details"><p class="attribution__raw-url">https://as1.ftcdn.net/v2/jpg/21/52/28/66/1000_F_2152286623_zv6w0zMeLCfIgSUqjvsmv6xpwL0x9UnK.jpg</p><p class="attribution__title">Source: <a href="https://www.europosters.se/cheerful-diverse-business-team-collaborating-in-a-bright-modern-office-meeting-discussing-ideas-and-laughing-together-f2152286623" target="_blank" class="attribution__link">www.europosters.se</a></p></div></li></ul></div></div></div></div></div><script>/**
+ * Fetches an image blob using a method that attempts to bypass CORS issues
+ * by adding 'alr=yes' to the URL and following redirects.
+ * @param {string} urlString
+ * @return {!Promise<!Blob>}
+ */
+async function fetchFifeImageBlobUsingAlr(urlString) {
+  if (urlString.startsWith('blob:') || urlString.startsWith('data:')) {
+    throw new Error('Input URL is already a blob or data URL.');
+  }
+  let url = new URL(urlString, window.location.href);
+  url.searchParams.set('alr', 'yes');
+  for (let i = 0; i < 5; i++) {
+    const response = await fetch(url.toString(), {credentials: 'include'});
+    if (!response.ok) {
+      throw new Error(`Fetch received not OK response: ${response.status}`);
+    }
+    if (!response.headers.get('content-type')?.startsWith('text/plain')) {
+      const blob = await response.blob();
+      if (blob.size > 0 && blob.type.startsWith('image/')) {
+        return blob;
+      }
+      throw new Error('Fetched blob is not a valid image.');
+    }
+    url = new URL(await response.text());
+  }
+  throw new Error('Exceeded maximum number of redirects.');
+}
+
+/**
+ * Updates image sources using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateImageSourcesUsingAlr() {
+  // Use Promise.all to handle all updates concurrently for better performance.
+  await Promise.all(
+      Array.from(document.querySelectorAll('img'), async (img) => {
+        // Only proceed if the img tag has a valid 'src' attribute with a
+        // googleusercontent URL.
+        if (img.src && img.src.includes('googleusercontent')) {
+          try {
+            const blob = await fetchFifeImageBlobUsingAlr(img.src);
+            // Create a new URL from the Blob and set it as the image's source.
+            img.src = URL.createObjectURL(blob);
+          } catch (error) {
+            // Do nothing.
+          }
+        }
+      }));
+}
+
+/**
+ * Updates background images using ALR.
+ * @return {!Promise<void>}
+ */
+async function updateBackgroundImagesUsingAlr() {
+  // Find all elements with a googleusercontent background image.
+  const elementsToProcess =
+      document.querySelectorAll('[style*="googleusercontent"]');
+  const urlRegex = /url\((['"]?)(https?:\/\/.*?googleusercontent.*?)\1\)/;
+
+  await Promise.all(Array.from(elementsToProcess, async (element) => {
+    const backgroundImage = element.style.backgroundImage;
+    const match = backgroundImage.match(urlRegex);
+
+    if (match && match[2]) {
+      const originalUrl = match[2];
+      try {
+        const blob = await fetchFifeImageBlobUsingAlr(originalUrl);
+        const blobUrl = URL.createObjectURL(blob);
+
+        // Directly update the element's style property.
+        element.style.backgroundImage =
+            backgroundImage.replace(originalUrl, blobUrl);
+      } catch (error) {
+        // Do nothing.
+      }
+    }
+  }));
+}
+
+// --- SLIDESHOW LOGIC ---
+/**
+ * Initializes the slideshow UI logic.
+ */
+function initializeSlideshowUi() {
+  const slides = document.querySelectorAll('.slide-container');
+  const prevButton = document.getElementById('prev-slide');
+  const nextButton = document.getElementById('next-slide');
+  const slideCounter = document.getElementById('slide-counter');
+  let currentSlide = 0;
+
+  function updateUi() {
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('active', index === currentSlide);
+    });
+    prevButton.disabled = currentSlide === 0;
+    nextButton.disabled = currentSlide === slides.length - 1;
+    slideCounter.textContent = slideCounter.dataset.format === 'compact'
+        ? `${currentSlide + 1} of ${slides.length}`
+        : `Slide ${currentSlide + 1} of ${slides.length}`;
+  }
+
+  function showNextSlide() {
+    if (currentSlide < slides.length - 1) {
+      currentSlide++;
+      updateUi();
+    }
+  }
+
+  function showPrevSlide() {
+    if (currentSlide > 0) {
+      currentSlide--;
+      updateUi();
+    }
+  }
+
+  nextButton.addEventListener('click', showNextSlide);
+  prevButton.addEventListener('click', showPrevSlide);
+  document.addEventListener('keydown', (e) => {
+    // Don't intercept arrow keys when the user is editing text.
+    const el = e.target;
+    if (el.isContentEditable || el.tagName === 'INPUT' ||
+        el.tagName === 'TEXTAREA') {
+      return;
+    }
+    if (e.key === 'ArrowRight') {
+      showNextSlide();
+    } else if (e.key === 'ArrowLeft') {
+      showPrevSlide();
+    }
+  });
+
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const darkIcon = document.getElementById('theme-toggle-dark-icon');
+  const lightIcon = document.getElementById('theme-toggle-light-icon');
+  const htmlEl = document.documentElement;
+
+  function setTheme(isDark) {
+    htmlEl.classList.toggle('dark', isDark);
+    darkIcon.classList.toggle('hidden', isDark);
+    lightIcon.classList.toggle('hidden', !isDark);
+    localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+  }
+  const isDarkMode = localStorage.getItem('color-theme') === 'dark' ||
+      (!('color-theme' in localStorage) &&
+       window.matchMedia('(prefers-color-scheme: dark)').matches);
+  setTheme(isDarkMode);
+  themeToggleBtn.addEventListener(
+      'click', () => setTheme(!htmlEl.classList.contains('dark')));
+
+  function updateScale() {
+    const baseWidth = 1280;
+    const baseHeight = 720;
+    const slideshowWrapper = document.getElementById('slideshow-wrapper');
+    const slideshowHolder = document.getElementById('slideshow-holder');
+
+    // Subtract padding to get the actual content area dimensions.
+    const holderStyle = getComputedStyle(slideshowHolder);
+    const paddingX = parseFloat(holderStyle.paddingLeft) +
+        parseFloat(holderStyle.paddingRight);
+    const paddingY = parseFloat(holderStyle.paddingTop) +
+        parseFloat(holderStyle.paddingBottom);
+    const availableWidth = slideshowHolder.clientWidth - paddingX;
+    const availableHeight = slideshowHolder.clientHeight - paddingY;
+
+    // Calculate the scale ratio based on both width and height.
+    const scaleX = availableWidth / baseWidth;
+    const scaleY = availableHeight / baseHeight;
+
+    // Use the smaller of the two ratios to ensure it fits.
+    const finalScale = Math.min(scaleX, scaleY);
+
+    // CSS zoom scales both visual appearance and layout box size,
+    // unlike transform:scale() which only affects visual rendering.
+    slideshowWrapper.style.zoom = finalScale;
+  }
+
+  updateUi();
+  updateScale();
+  window.addEventListener('resize', updateScale);
+}
+
+document.addEventListener('DOMContentLoaded', async function() {
+  await Promise.all(
+      [updateImageSourcesUsingAlr(), updateBackgroundImagesUsingAlr()]);
+  initializeSlideshowUi();
+});
+</script></body></html>
